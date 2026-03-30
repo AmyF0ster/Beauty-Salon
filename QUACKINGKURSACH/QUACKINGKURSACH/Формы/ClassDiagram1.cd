@@ -1,0 +1,349 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="QUACKINGKURSACH.AdminAppointmentsForm" Collapsed="true">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>UCAAAAAAACAAABCSACCAAABCIMy7BwAAkHAPAAAAAAI=</HashCode>
+      <FileName>Формы\AdminAppointmentsForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.AdminClientsEdit" Collapsed="true">
+    <Position X="0.5" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAAgAAASAAABACAACAAABCIMg5BAAAEHAOAAAAAAA=</HashCode>
+      <FileName>Формы\AdminClientsEdit.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.AdminFormMain" Collapsed="true">
+    <Position X="0.5" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAAACAMQ7AAAAgHAPAAAAAAA=</HashCode>
+      <FileName>Формы\AdminFormMain.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.AdminProducts" Collapsed="true">
+    <Position X="2" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>cCAAAAAAASCAABCQEACAAABCIMy7BwAAkHAPAAAAAII=</HashCode>
+      <FileName>Формы\AdminProducts.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.AdminProviders" Collapsed="true">
+    <Position X="2" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>cCAAAAAAATAAABCBAICAAABCINw7BgAg0HAfAAAAQII=</HashCode>
+      <FileName>Формы\AdminProviders.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.AdminServieces" Collapsed="true">
+    <Position X="0.5" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAAAAAASAAABCAAACAAAFCIMw7AAAAkHAOAAAAAAI=</HashCode>
+      <FileName>Формы\AdminServieces.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.AdminStaffEdit" Collapsed="true">
+    <Position X="2" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAAASAAABCAEACAAAACIMw7BAAAgBAOAAAABIA=</HashCode>
+      <FileName>Формы\AdminStaffEdit.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.AdminStaffMain" Collapsed="true">
+    <Position X="0.5" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAAACAAA4AAAAAHAAAAAAAAA=</HashCode>
+      <FileName>Формы\AdminStaffMain.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.AdminUsersForm" Collapsed="true">
+    <Position X="0.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CCAAAAAAASAAABAAAACAAABCIMw7AAAAEHAPAAAAAAI=</HashCode>
+      <FileName>Формы\AdminUsersForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.AppointmentForm" Collapsed="true">
+    <Position X="2" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>cCAAAAAAASAgABCSAACAAABCIAAYAAAAEGAAAAAAAAA=</HashCode>
+      <FileName>Формы\AppointmentForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.ClientForm" Collapsed="true">
+    <Position X="3.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAAAAAACAAABAAAACAAABCAEg4BAAAEHAIAAAAIAI=</HashCode>
+      <FileName>Формы\ClientForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.Form1" Collapsed="true">
+    <Position X="3.5" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAAAAAACAAABAAAACAAAACAAAYAAAAEGAAAAAAAAA=</HashCode>
+      <FileName>Формы\Form1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.Print" Collapsed="true">
+    <Position X="2" Y="4.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAABASAACAAACCAAAYAAAAAEAAAAEAAAA=</HashCode>
+      <FileName>Формы\Print.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.StaffForm" Collapsed="true">
+    <Position X="2" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAAAAAACAAABAAAACAAADCAAi8BwAAEHAAAAAAAAI=</HashCode>
+      <FileName>Формы\StaffForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.Appointment" Collapsed="true">
+    <Position X="3.5" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAroAAACQACAAAAAAADQCAAAAAEAAAAKwwgQQIAgBAA=</HashCode>
+      <FileName>Appointment.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.Appointmentclass" Collapsed="true">
+    <Position X="3.5" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQCAAAAEgAAAAAQAAAAAQAABAAAQAAACAQA=</HashCode>
+      <FileName>Appointmentclass.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.AppointmentPriceSort" Collapsed="true">
+    <Position X="3.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>AppointmentPriceSort.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.Authorization" Collapsed="true">
+    <Position X="9.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQAAAAAAAAkAEAABAAAAAAAAACAAAQAgAAEAA=</HashCode>
+      <FileName>Authorization.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.Client" Collapsed="true">
+    <Position X="5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgACAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAIAAAAAA=</HashCode>
+      <FileName>Client.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.ClientFIOSort" Collapsed="true">
+    <Position X="3.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAACAAAgAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>ClientFIOSort.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.Clients" Collapsed="true">
+    <Position X="5" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAJAAAAAAAAAkAAEAAAACAAEDQABAAAA=</HashCode>
+      <FileName>Clients.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.ClientStaffFIOSortcs" Collapsed="true">
+    <Position X="6.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>ClientStaffFIOSortcs.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.Employee" Collapsed="true">
+    <Position X="6" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgACAAAAAAAAAIAAAAAAAAAAAACAAAAAAAIAIAAAQAA=</HashCode>
+      <FileName>Employee.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.EmployeeExpSort" Collapsed="true">
+    <Position X="5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>EmployeeExpSort.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.EmployeeFIOSort" Collapsed="true">
+    <Position X="8" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAABAAAAgAAA=</HashCode>
+      <FileName>EmployeeFIOSort.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.EmployeeIdSort" Collapsed="true">
+    <Position X="6.5" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>EmployeeIdSort.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.ProdNameSort" Collapsed="true">
+    <Position X="8" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>ProdNameSort.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.ProdNumbSort" Collapsed="true">
+    <Position X="6.5" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>ProdNumbSort.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.ProdPriceSort" Collapsed="true">
+    <Position X="8" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>ProdPriceSort.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.Product" Collapsed="true">
+    <Position X="6.75" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACAAAAEAAKIAAAAAAAQQAmCAAGAAAACQIAARIAgAAA=</HashCode>
+      <FileName>Product.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.Productclass" Collapsed="true">
+    <Position X="6.75" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAAEAQIAAAAAAAAAAASABACAAAAAAAAQAAAACAA=</HashCode>
+      <FileName>Productclass.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.Program" Collapsed="true">
+    <Position X="9.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Program.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.ProviderClass" Collapsed="true">
+    <Position X="8.25" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAEAAAAAAAABAAAAAAAAACAAAAAAAAAAAAQAAA=</HashCode>
+      <FileName>ProviderClass.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.ProviderEmployee" Collapsed="true">
+    <Position X="6" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABAAAAAAAAAAAAEAAgAAAgAEAAgAgAAAASAAAAAA=</HashCode>
+      <FileName>ProviderEmployee.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.Providers" Collapsed="true">
+    <Position X="8.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAmAAAQEAAAAAAAAAAAQAAEBAAGAgAACAAAFQIAgAAA=</HashCode>
+      <FileName>Providers.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.ProviderStaffClass" Collapsed="true">
+    <Position X="7.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAA=</HashCode>
+      <FileName>ProviderStaffClass.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.Service" Collapsed="true">
+    <Position X="0.5" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACAEAAEAACQAAAACAAQAAEEAAGAAAACAAAAUKAgAAA=</HashCode>
+      <FileName>Service.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.ServiceClass" Collapsed="true">
+    <Position X="0.5" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAEAQAAAAAAAAAAAAQAAACAAAAAAAAQAAAAAAA=</HashCode>
+      <FileName>ServiceClass.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.ServIdSort" Collapsed="true">
+    <Position X="2.25" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>ServIdSort.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.ServNameSort" Collapsed="true">
+    <Position X="2.25" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>ServNameSort.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.ServPriceSort" Collapsed="true">
+    <Position X="4.25" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>ServPriceSort.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.SortByProviderId" Collapsed="true">
+    <Position X="4.25" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>SortByProviderId.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.SortByProviderName" Collapsed="true">
+    <Position X="5" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>SortByProviderName.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.Staff" Collapsed="true">
+    <Position X="6" Y="6" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>KAAAAEAEAAIAAAJAAAAQIAIAAAGAAAACgAAAQIAgAAA=</HashCode>
+      <FileName>Staff.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="QUACKINGKURSACH.UserLoginSort" Collapsed="true">
+    <Position X="7.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>UserLoginSort.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.UserRoleSort" Collapsed="true">
+    <Position X="9.5" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAA=</HashCode>
+      <FileName>UserRoleSort.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="QUACKINGKURSACH.Users" Collapsed="true">
+    <Position X="9.75" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>YAAAAIAQAAAAAAhEAAEQAAAAAAEAAAAiEAAAQAAgBgA=</HashCode>
+      <FileName>Users.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
